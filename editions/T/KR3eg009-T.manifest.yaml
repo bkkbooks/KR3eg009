@@ -1,0 +1,22 @@
+canonical_identifier: bkk:krp/KR3eg009/T/v1
+canonical_location: https://kanripo.org/bkk/KR3eg009/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 外感溫病篇
+  identifiers:
+    krp: KR3eg009
+  tags:
+    kr-categories: KR3eg
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eg009.xml
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 1, filename: KR3eg009_001-T.yaml, hash: 'sha256:ff7419eb36547eed2c21fce81900aa6cc5e0df7ee416b3dd4e86bf27d160abc5'}
+table_of_contents: []
+hash: sha256:e5476f9d98d3a7e488f64e6566f6396007998c9e6f858cd2bf3edecdf855df94

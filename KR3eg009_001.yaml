@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3eg009/t/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 外感溫病篇
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eg009.xml
+hash: sha256:ff7419eb36547eed2c21fce81900aa6cc5e0df7ee416b3dd4e86bf27d160abc5
