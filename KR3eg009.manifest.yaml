@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3eg009/v1
 canonical_location: https://kanripo.org/bkk/KR3eg009/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   title: 外感溫病篇
   identifiers:
@@ -21,4 +21,4 @@ assets:
     filename: KR3eg009_001.yaml
     hash: sha256:ff7419eb36547eed2c21fce81900aa6cc5e0df7ee416b3dd4e86bf27d160abc5
 table_of_contents: []
-hash: sha256:d8f2a4a8f34828352931c5f369d97d921ff04c7fe60e3ee7d8b97aa05f1384f7
+hash: sha256:bfbe836a2e159ab883bdebf9160111c3913ac2ca92b4ae689f11448388a85b9c
